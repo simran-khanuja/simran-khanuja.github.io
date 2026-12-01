@@ -14,7 +14,7 @@
     <!-- Required meta tags -->
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="Simran Khanuja - PhD Candidate at CMU, researching cultural inclusivity in multimodal AI">
+    <meta name="description" content="Simran Khanuja – final-year PhD candidate at CMU's Language Technologies Institute, working on post-training, alignment, and evaluation of generative AI.">
     <meta name="author" content="Simran Khanuja">
     <meta name="theme-color" content="#C4704B">
 
@@ -83,50 +83,53 @@
                     <aside class="job-market" aria-label="Job market">
                         <span class="job-market-dot" aria-hidden="true"></span>
                         <p>
-                            <strong>I am on the industry job market for 2027 positions!</strong>
-                            I'm looking for roles in alignment / post-training / evals / multimodality. For a more candid take on what I want to work on, check out my
+                            <strong>I'm on the industry job market for 2027 Research Scientist positions!</strong>
+                            I'm particularly interested in post-training, model alignment and behavior, evaluation, and multimodal AI.
+                            For a more candid take on my research interests, check out my
                             <a class="in-text" href="blog/what-do-you-work-on/">blog</a>.
                         </p>
                     </aside>
                     <div class="about">
                         <p>
-                            Hi! I am a final year PhD candidate at the
+                            Hi! I am a final-year PhD candidate at the
                             <a class="in-text" href="https://www.lti.cs.cmu.edu/" target="_blank">Language Technologies Institute</a>
-                            at Carnegie Mellon University. I am advised by
-                            <a class="in-text" href="http://www.phontron.com/" target="_blank">Graham Neubig</a> and have
-                            wonderful friends and collaborators at
+                            at Carnegie Mellon University, advised by
+                            <a class="in-text" href="http://www.phontron.com/" target="_blank">Graham Neubig</a>.
+                            I have wonderful friends and collaborators at
                             <a class="in-text" href="https://www.cs.cmu.edu/~neulab/" target="_blank">Neulab</a> :)
                         </p>
 
                         <p>
-                            Broadly, I am passionate about making AI genuinely useful for real-world applications and a diverse set of users,
-                            drawing inspiration from what people actually need but these systems lack.
-                            I am always excited to explore new directions which serve this grander goal, but my work thus far has focused on three main areas:
+                            My research focuses on understanding and improving the behavior of generative AI models through post-training, evaluation, and interpretability,
+                            with a particular interest in multimodality, complex human preferences, and real-world applications.
+                            I'm most drawn to problems where AI positively impacts society, drawing inspiration from what people actually need but these systems lack.
+                            My work so far falls into three main areas:
+                        </p>
+
+                        <p>
+                            <strong>(1) Post-Training, Alignment &amp; Controllable Generation.</strong>
+                            I work on methods for eliciting desired model behaviors through reward modeling and design, and inference-time interventions.
+                            My recent work explores multi-objective RL for image generation, with safeguards against reward hacking
+                            (<a class="in-text" href="https://image-study.org/t-dig/" target="_blank">T-DIG</a>), and mechanistic interpretability and activation steering for controllable LLM generation
+                            (<a class="in-text" href="https://arxiv.org/abs/2603.23301" target="_blank">CuE</a>).
                         </p>
                         <p>
-                            <strong>(1) LLM/Multimodal Evaluation</strong> <em>&mdash; evaluation, benchmarks, multilingual and multicultural NLP.</em><br>
-                            Evaluation is what truly drives progress, and it should be grounded in
-                            real-world needs. I've built benchmarks and metrics inspired by what people use (or could use) these models for &mdash;
-                            culturally translating images for applications like ads, education, and TV/film
-                            (<a class="in-text" href="https://machine-transcreation.github.io/image-transcreation/" target="_blank">image transcreation</a>,
-                            <strong>Best Paper, EMNLP 2024</strong>); speech understanding across a long-tail set of languages
-                            (<a class="in-text" href="assets/fleurs_slt.pdf" target="_blank">FLEURS</a>,
-                            <strong>Best Paper, SLT 2022</strong>); and code-mixed inputs, common in multilingual communities
-                            (<a class="in-text" href="https://microsoft.github.io/GLUECoS/" target="_blank">GLUECoS</a>).
+                            <strong>(2) Evaluation &amp; Understanding Model Behavior.</strong>
+                            I am interested in identifying model failures and developing evaluations that measure progress on real-world tasks, especially when they are non-verifiable.
+                            My work spans adversarial evaluation of vision-language models
+                            (<a class="in-text" href="https://arxiv.org/abs/2410.14669" target="_blank">NaturalBench</a>), culturally translating images for applications like ads, education, and TV/film
+                            (<a class="in-text" href="https://machine-transcreation.github.io/image-transcreation/" target="_blank">Image Transcreation</a>, <strong>Best Paper at EMNLP 2024</strong>;
+                            <a class="in-text" href="https://arxiv.org/abs/2506.09109" target="_blank">CAIRE</a>), and multilingual speech and language understanding
+                            (<a class="in-text" href="assets/fleurs_slt.pdf" target="_blank">FLEURS</a>, <strong>Best Paper at SLT 2022</strong>; <a class="in-text" href="https://microsoft.github.io/GLUECoS/" target="_blank">GLUECoS</a>).
                         </p>
                         <p>
-                            <strong>(2) Models/Methodological Interventions</strong> <em>&mdash; interpretability, alignment, reward modeling, personalization.</em><br>
-                            I've worked on probing and improving model representations for broader linguistic and cultural coverage &mdash;
-                            <a class="in-text" href="https://arxiv.org/pdf/2103.10730.pdf" target="_blank">MuRIL</a>,
-                            <a class="in-text" href="https://neulab.github.io/Pangea/" target="_blank">Pangea</a> and
-                            <a class="in-text" href="https://arxiv.org/abs/2508.07414" target="_blank">Cultural Pangea</a>, and inference-time
-                            <a class="in-text" href="https://arxiv.org/pdf/2603.23301" target="_blank">steering</a> for controllable,
-                            culturally aware generation. I've also worked on improving user-conditioned diversity in image generation (<a class="in-text" href="https://image-study.org/t-dig/" target="_blank">T-DIG</a>).
-                        </p>
-                        <p>
-                            <strong>(3) Data Selection &amp; Synthetic Data</strong> <em>&mdash; data-efficient training, synthetic data.</em><br>
-                            Much of my work has been in data-scarce settings, like when dealing with the long tail of languages and cultures, or domains like ads/education where data is copyrighted. Some of my work here has been on data-efficient fine-tuning
-                            (<a class="in-text" href="https://arxiv.org/abs/2311.06379" target="_blank">DeMuX</a>), and synthetic data creation for image generation (<a class="in-text" href="https://image-study.org/t-dig/" target="_blank">T-DIG</a>).
+                            <strong>(3) Data &amp; Training.</strong>
+                            I explore how data selection, generation, and model training can improve capabilities, particularly in data-scarce settings.
+                            My work includes data selection for efficient fine-tuning
+                            (<a class="in-text" href="https://arxiv.org/abs/2311.06379" target="_blank">DeMuX</a>), synthetic data for multimodal generation
+                            (<a class="in-text" href="https://image-study.org/t-dig/" target="_blank">T-DIG</a>), model distillation
+                            (<a class="in-text" href="https://arxiv.org/abs/2106.02834" target="_blank">MergeDistill</a>), and multicultural foundation models
+                            (<a class="in-text" href="https://arxiv.org/abs/2103.10730" target="_blank">MuRIL</a>, <a class="in-text" href="https://neulab.github.io/Pangea/" target="_blank">Pangea</a>, <a class="in-text" href="https://arxiv.org/abs/2508.07414" target="_blank">Cultural Pangea</a>).
                         </p>
 
                         <p>
@@ -136,7 +139,7 @@
                             <a class="in-text" href="https://www.linkedin.com/posts/bitsaa_were-delighted-to-announce-the-results-of-activity-7412141737432760320-eO5t" target="_blank">BITS 30 Under 30 (Research)</a>,
                             <a class="in-text" href="https://web-preview.cs.cmu.edu/funds/endowed-funds" target="_blank">CMU Waibel Presidential Fellowship</a>, and two Best Paper Awards at
                             <a class="in-text" href="https://2024.emnlp.org/program/best_papers/" target="_blank">EMNLP 2024</a> and
-                            <a class="in-text" href="https://slt2022.org/best-papers.php" target="_blank">SLT 2022</a>.
+                            <a class="in-text" href="https://web.archive.org/web/20250520062632/https://slt2022.org/best-papers.php" target="_blank">SLT 2022</a>.
                         </p>
 
                         <p>
@@ -145,7 +148,7 @@
                             <a class="in-text" href="https://parthatalukdar.github.io/" target="_blank">Partha Talukdar</a> (Google DeepMind),
                             <a class="in-text" href="https://www.ruder.io/" target="_blank">Sebastian Ruder</a> (Google DeepMind),
                             <a class="in-text" href="https://scholar.google.fr/citations?user=45KfCpgAAAAJ&hl=fr" target="_blank">Alexis Conneau</a> (Google DeepMind),
-                            <a class="in-text" href="https://www.microsoft.com/en-us/research/people/susitara/" target="_blank">Sunayana Sitaram</a> (Microsoft Research),
+                            <a class="in-text" href="https://sunayanasitaram.github.io/" target="_blank">Sunayana Sitaram</a> (Microsoft Research),
                             <a class="in-text" href="https://mbzuai.ac.ae/study/faculty/monojit-choudhury/" target="_blank">Monojit Choudhury</a> (Microsoft Research), and
                             <a class="in-text" href="https://und.edu/directory/s.vidhyadharan#researchint" target="_blank">Dr. Sreejith V</a> (BITS Pilani).
                         </p>
@@ -161,6 +164,10 @@
                 <section id="updates">
                     <h2 class="header">Updates</h2>
                     <div class="updates-container">
+                        <div class="update-item">
+                            <span class="update-date">Nov 2026</span>
+                            <span class="update-content">Attended the Meta AI Scholars Summit!</span>
+                        </div>
                         <div class="update-item">
                             <span class="update-date">July 2026</span>
                             <span class="update-content">Came on a <a href="https://www.youtube.com/watch?v=Z7roOgkIo38" target="_blank">podcast</a> to share my thoughts on some of the most relevant problems in AI today!</span>
@@ -315,7 +322,7 @@
                         </div>
                         <div class="update-item">
                             <span class="update-date">Jul 2019</span>
-                            <span class="update-content">Started bachelor thesis at <a href="https://www.microsoft.com/en-us/research/lab/microsoft-research-india/">Microsoft Research India</a> with <a href="https://www.microsoft.com/en-us/research/people/susitara/">Dr. Sunayana Sitaram</a>!</span>
+                            <span class="update-content">Started bachelor thesis at <a href="https://www.microsoft.com/en-us/research/lab/microsoft-research-india/">Microsoft Research India</a> with <a href="https://sunayanasitaram.github.io/">Dr. Sunayana Sitaram</a>!</span>
                         </div>
                         <div class="update-item">
                             <span class="update-date">Jun 2019</span>
@@ -332,6 +339,14 @@
                 <section id="awards">
                     <h2 class="header">Awards & Honors</h2>
                     <div class="awards-grid">
+                        <div class="award-card">
+                            <span class="award-icon">&#127942;</span>
+                            <div class="award-content">
+                                <h4>Meta AI Scholars Summit</h4>
+                                <p>One of 50 PhD students selected to participate</p>
+                                <span class="award-year">2026</span>
+                            </div>
+                        </div>
                         <div class="award-card">
                             <span class="award-icon">&#127942;</span>
                             <div class="award-content">
@@ -413,14 +428,13 @@
 
                     <div class="pub-filters" role="group" aria-label="Filter publications by area">
                         <button class="pub-filter active" data-filter="all" data-tip="All publications">All</button>
-                        <button class="pub-filter" data-filter="evals" data-tip="Benchmarks/metrics that stress-test models and align measurement with real-world use">LLM/Multimodal Evals</button>
-                        <button class="pub-filter" data-filter="methods" data-tip="Models and methodological interventions for broader linguistic and cultural coverage">Models/Methods</button>
-                        <button class="pub-filter" data-filter="data" data-tip="Data-efficient learning — which data to label and use under a fixed budget">Data Selection</button>
-                        <button class="pub-filter" data-filter="interp" data-tip="Probing model representations and steering/aligning model behavior">Interp / Alignment</button>
+                        <button class="pub-filter" data-filter="post" data-tip="RL, reward design, and inference-time steering">Post-Training &amp; Alignment</button>
+                        <button class="pub-filter" data-filter="evals" data-tip="Benchmarks and metrics">Evals</button>
+                        <button class="pub-filter" data-filter="data" data-tip="Data selection, synthetic data, distillation, and foundation models">Data &amp; Training</button>
                         <button class="pub-filter" data-filter="zero" data-tip="Work that proposes a new task or changes the task definition for a problem">0.x &rarr; 1</button>
                     </div>
 
-                    <div class="publication-card" data-cat="methods data">
+                    <div class="publication-card" data-cat="post data">
                         <span class="papertitle">T-DIG: Text-Conditioned Diversity for Image Generation</span>
                         <div class="paper-authors">
                             <span class="thisauthor">Simran Khanuja</span>, Rohit Gandikota, Gaurav Parmar, Graham Neubig
@@ -434,7 +448,7 @@
                         </div>
                     </div>
 
-                    <div class="publication-card" data-cat="methods interp">
+                    <div class="publication-card" data-cat="post">
                         <span class="papertitle">Steering LLMs for Culturally Localized Generation</span>
                         <div class="paper-authors">
                             <span class="thisauthor">Simran Khanuja</span>, Hongbin Liu, Shujian Zhang, John Lambert, Mingqing Chen, Rajiv Mathews, Lun Wang
@@ -445,7 +459,7 @@
                         </div>
                     </div>
 
-                    <div class="publication-card" data-cat="methods">
+                    <div class="publication-card" data-cat="">
                         <span class="papertitle">HILITe: Human-AI Collaborative Framework for Image Transcreation</span>
                         <div class="paper-authors">
                             <span class="thisauthor">Simran Khanuja</span>, Yutong Zhang, Aayush Bheemaiah, Jainish Patel, Arya Pasumarthi, Armaan Sharma, Sophia Li, Yueqi Song, Michael Saxon, Diyi Yang, Graham Neubig
@@ -479,7 +493,7 @@
                         </div>
                     </div>
 
-                    <div class="publication-card" data-cat="methods">
+                    <div class="publication-card" data-cat="data">
                         <span class="papertitle">Pangea: A Fully Open Multilingual Multimodal LLM for 39 Languages</span>
                         <div class="paper-authors">
                             Xiang Yue*, Yueqi Song*, Akari Asai, Seungone Kim, Jean de Dieu Nyandwi, <span class="thisauthor">Simran Khanuja</span>, Anjali Kantharuban, Lintang Sutawika, Sathyanarayanan Ramamoorthy, Graham Neubig
@@ -492,7 +506,7 @@
                         </div>
                     </div>
 
-                    <div class="publication-card" data-cat="methods">
+                    <div class="publication-card" data-cat="data">
                         <span class="papertitle">Grounding Multilingual Multimodal LLMs With Cultural Knowledge (Cultural Pangea)</span>
                         <div class="paper-authors">
                             Jean de Dieu Nyandwi, Yueqi Song, <span class="thisauthor">Simran Khanuja</span>, Graham Neubig
@@ -504,7 +518,7 @@
                         </div>
                     </div>
 
-                    <div class="publication-card award" data-cat="methods">
+                    <div class="publication-card award" data-cat="">
                         <span class="badge badge-sp">&#127942; Best Paper Runner-Up</span>
                         <span class="papertitle">HILITE: Human-in-the-loop Interactive Tool for Image Editing</span>
                         <div class="paper-authors">
@@ -513,13 +527,24 @@
                         <span class="conf"><a class="confshort" href="https://studentpapers-bigdata2024.netlify.app/">IEEE BigData 2024</a> | IEEE International Conference on Big Data (Undergraduate Symposium)</span>
                     </div>
 
+                    <div class="publication-card" data-cat="evals">
+                        <span class="papertitle">NaturalBench: Evaluating Vision-Language Models on Natural Adversarial Samples</span>
+                        <div class="paper-authors">
+                            Baiqi Li, Zhiqiu Lin, Wenxuan Peng, Jean de Dieu Nyandwi, Daniel Jiang, Zixian Ma, <span class="thisauthor">Simran Khanuja</span>, Ranjay Krishna, Graham Neubig, Deva Ramanan
+                        </div>
+                        <span class="conf"><a class="confshort" href="https://neurips.cc/">NeurIPS 2024</a> | Conference on Neural Information Processing Systems</span>
+                        <div class="paper-links">
+                            <a class="tag" href="https://arxiv.org/pdf/2410.14669" target="_blank">pdf</a>
+                        </div>
+                    </div>
+
                     <div class="publication-card award" data-cat="zero evals">
                         <span class="badge badge-sp">&#127942; Best Paper</span>
-                        <span class="papertitle">An image speaks a thousand words, but can everyone listen? On translating images for cultural relevance</span>
+                        <span class="papertitle">An image speaks a thousand words, but can everyone listen? On image transcreation for cultural relevance</span>
                         <div class="paper-authors">
                             <span class="thisauthor">Simran Khanuja</span>, Sathyanarayanan Ramamoorthy, Yueqi Song, Graham Neubig
                         </div>
-                        <span class="conf"><a class="confshort" href="https://2024.naacl.org/">EMNLP '24</a> | Conference on Empirical Methods in Natural Language Processing</span>
+                        <span class="conf"><a class="confshort" href="https://2024.emnlp.org/">EMNLP '24</a> | Conference on Empirical Methods in Natural Language Processing</span>
                         <div class="paper-links">
                             <a class="tag" href="https://machine-transcreation.github.io/image-transcreation/" target="_blank">website</a>
                             <a class="tag" href="https://arxiv.org/pdf/2404.01247.pdf" target="_blank">pdf</a>
@@ -577,14 +602,14 @@
                         <div class="paper-authors">
                             Alexis Conneau*, Min Ma*, <span class="thisauthor">Simran Khanuja</span>*, Yu Zhang, Vera Axelrod, Siddharth Dalmia, Jason Riesa, Clara Rivera, Ankur Bapna
                         </div>
-                        <span class="conf"><a class="confshort" href="https://slt2022.org/">SLT '22</a> | IEEE Spoken Language Technology Workshop</span>
+                        <span class="conf"><a class="confshort" href="https://web.archive.org/web/2025/https://slt2022.org/">SLT '22</a> | IEEE Spoken Language Technology Workshop</span>
                         <div class="paper-links">
                             <a class="tag" href="assets/fleurs_slt.pdf" target="_blank">pdf</a>
                             <a class="tag" href="cites/fleurs.bib" target="_blank">cite</a>
                         </div>
                     </div>
 
-                    <div class="publication-card" data-cat="methods">
+                    <div class="publication-card" data-cat="data">
                         <span class="papertitle">MergeDistill: Merging Pre-trained Language Models using Distillation</span>
                         <div class="paper-authors">
                             <span class="thisauthor">Simran Khanuja</span>, Melvin Johnson, Partha Talukdar
@@ -597,7 +622,7 @@
                         </div>
                     </div>
 
-                    <div class="publication-card award" data-cat="methods">
+                    <div class="publication-card award" data-cat="data">
                         <span class="badge badge-sp">&#128240; Media Coverage</span>
                         <span class="papertitle">MuRIL: Multilingual Representations for Indian Languages</span>
                         <div class="paper-authors">
